@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(2, 4, 43);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1{
+    color: rgb(40, 40, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-left: 50px; 
+}
+
+.navbar a{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 20px; 
+}
+
+.navbar button{
+    background-color: rgb(40, 40, 255);
+    width: 90px;
+    height: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    margin-right: 50px;
+}
+
+.content{
+    width: 100%;
+    height: 300px;
+    background-color: rgba(227, 227, 227, 0.747);
+    
+    
+}
+
+.content h5{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(40, 40, 255);
+    padding-left: 50px;
+    padding-top: 30px;
+    line-height: 25px;
+}
+
+.content .one{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-left:50px ;
+    
+}
+
+.content .two{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-left: 50px;
+    color: rgb(40, 40, 255);
+    line-height: 40px;
+    
+}
+
+.content p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-left: 50px;
+}
+
+.three{
+    background-color: rgb(40, 40, 255);
+    color: white;
+    margin-left: 50px;
+    width: 100PX;
+    height: 35px;
+    border-radius: 5px;
+    margin-top: 50px;
+    border-color: rgb(40, 40, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.four{
+     background-color: rgb(255, 255, 255);
+    color: rgb(40, 40, 255);
+    margin-left: 50px;
+    width: 120PX;
+    height: 35px;
+    border-radius: 5px;
+    margin-top: 50px;
+    border-color: rgb(40, 40, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+.features{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+}
+
+.features h6{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(40, 40, 255);
+    padding-left: 45%;
+    padding-top: 20px;
+}
+
+.features h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-left: 37%;
+    padding-top: 8px;
+}
+
+.parent{
+    display: flex;  
+}
+
+.child{
+    width: 270px;
+    height: 90px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 50px;
+    margin-top: 30px;
+    border-radius: 5px;
+    border-color: black;
+    border-style: solid;
+    border-width: 1px;
+    text-align: center;
+    padding-top: 80px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.about{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(254, 247, 247);
+    display: flex;
+    
+}
+
+.laptop{
+    width: 400px;
+    height: 280px;
+    padding-left: 50px;
+    padding-top: 10px; 
+}
+
+.five{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(40, 40, 255);
+    padding-left: 50px;
+    padding-top: 10px;
+    line-height: 50px;
+}
+
+.six{
+    color: black;
+    line-height: 30px;
+}
+
+.seven{
+    color: black;
+    line-height: 20px;
+}
+
+.eight{
+    background-color: rgb(40, 40, 255);
+    color: white;
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    border-color: rgb(40, 40, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 20px;
+}
